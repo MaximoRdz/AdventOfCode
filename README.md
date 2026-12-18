@@ -2,7 +2,7 @@
 
 Bibliography used to solve and understand the calendar puzzles. 
 
-## 2026 --- C and CUDA
+## 2026 &mdash; C and CUDA
 
 ## 2025 --- JavaScript
 
