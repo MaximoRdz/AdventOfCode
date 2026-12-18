@@ -2,7 +2,18 @@
 
 Bibliography used to solve and understand the calendar puzzles. 
 
-## 2023 -- Python
+## 2026 --- C and CUDA
+
+## 2025 --- JavaScript
+
+* [kdtree](https://en.wikipedia.org/wiki/K-d_tree)
+* [DisJoint-set-data-structure](https://en.wikipedia.org/wiki/Disjoint-set_data_structure)
+* [Summed-area table / integral image](https://en.wikipedia.org/wiki/Summed-area_table)
+* [Largest Rectangle in a Histogram](https://algotree.org/algorithms/stack_based/largest_rectangle_in_histogram/)
+* [Coordinates Compression](https://usaco.guide/silver/sorting-custom?lang=cpp#coordinate-compression)
+* [Gauss-Jordan Elimination](https://cp-algorithms.com/linear_algebra/linear-system-gauss.html)
+
+## 2023 --- Python
 
 * [Algorithms Theory](https://www.codesdope.com/course/algorithms-introduction/)
 * [Point in Polygon Algorithm](https://en.wikipedia.org/wiki/Point_in_polygon)
@@ -18,16 +29,8 @@ Bibliography used to solve and understand the calendar puzzles.
 * [SymPy](https://docs.sympy.org/latest/tutorials/intro-tutorial/intro.html)
 * [Networkx Python Graph Lib](https://networkx.org/documentation/stable/tutorial.html)
 
-## 2022 -- C++
+## 2022 --- C++
 
 * [Cplusplus](https://cplusplus.com/doc/tutorial/)
 
-## 2025 -- JavaScript
-
-* [kdtree](https://en.wikipedia.org/wiki/K-d_tree)
-* [DisJoint-set-data-structure](https://en.wikipedia.org/wiki/Disjoint-set_data_structure)
-* [Summed-area table / integral image](https://en.wikipedia.org/wiki/Summed-area_table)
-* [Largest Rectangle in a Histogram](https://algotree.org/algorithms/stack_based/largest_rectangle_in_histogram/)
-* [Coordinates Compression](https://usaco.guide/silver/sorting-custom?lang=cpp#coordinate-compression)
-* [Gauss-Jordan Elimination](https://cp-algorithms.com/linear_algebra/linear-system-gauss.html)
 ---
